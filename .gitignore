@@ -1,0 +1,21 @@
+# Ambiente virtual
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Arquivos do sistema
+.DS_Store
+
+# Arquivos temporários
+*.log
+
+# Jupyter
+.ipynb_checkpoints
+
+# Variáveis de ambiente
+.env
+
+# Arquivos grandes opcionais (se quiser)
+*.parquet
