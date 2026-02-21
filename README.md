@@ -42,13 +42,21 @@ O dashboard apresenta os seguintes indicadores:
 
 
 projeto_streamlit/
+
 │
+
 ├─ data/
+
 │ └─ entregas_fake.csv
+
 │
+
 ├─ app.py
+
 ├─ generate_data.py
+
 ├─ requirements.txt
+
 └─ README.md
 
 
@@ -70,7 +78,7 @@ projeto_streamlit/
 
 bash
 
-git clone https://github.com/seu-repositorio/logistics-dashboard.git
+git clone [https://github.com/seu-repositorio/logistics-dashboard.git](https://github.com/adrianosQueiroz/logistics-streamlit-dashboard.git)
 cd logistics-dashboard
 
 2. Criar ambiente virtual
@@ -108,14 +116,6 @@ prazos de entrega
 custos logísticos
 regiões de entrega
 Isso permite reproduzir cenários reais sem utilizar dados sensíveis.
-
-📈 Possíveis evoluções do projeto
-
-Inclusão de filtros interativos
-Modelagem dimensional (Star Schema)
-Pipeline de dados (camadas bronze/silver/gold)
-Deploy em nuvem
-Previsão de atraso com Machine Learning
 
 
 👨‍💻 Autor
